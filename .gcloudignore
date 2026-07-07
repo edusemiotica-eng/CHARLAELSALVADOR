@@ -1,0 +1,13 @@
+.gcloudignore
+.git
+.gitignore
+node_modules/
+src/
+public/
+*.md
+*.json
+*.ts
+*.tsx
+.agents/
+.vscode/
+.gemini/
